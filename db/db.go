@@ -16,7 +16,7 @@ func InitDB() *gorm.DB {
 	err := godotenv.Load(".env")
 
 	if err != nil {
-		log.Fatal("Error load env")
+		log.Println("Warning: .env file not found")
 	}
 
 	conn := os.Getenv("POSTGRES_URL")
